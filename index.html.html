@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary 💖</title>
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(-45deg, #ffd6e8, #ffe6ff, #e6f0ff, #fff5e6);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.page {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  max-width: 900px;
+  box-sizing: border-box;
+  animation: fadeIn 1s ease forwards;
+}
+.page.active { display: flex; }
+
+h1, h2, p { color: #cc2e92; margin: 10px 0; }
+
+.center-text {
+  font-size: 28px;
+  padding: 20px 30px;
+  border: 4px solid #ff99cc;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.7);
+  max-width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  background: #ff99cc;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+button:hover { transform: scale(1.1); }
+
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+.heart {
+  position: fixed;
+  font-size: 24px;
+  color: #ff4d88;
+  animation: float 4s linear forwards;
+  z-index: 1000;
+}
+@keyframes float {
+  0% {transform: translateY(0) scale(1); opacity:1;}
+  100% {transform: translateY(-600px) scale(1.5); opacity:0;}
+}
+
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 900px;
+}
+.photo-gallery img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.photo-gallery img:hover { transform: scale(1.1); }
+
+#lightbox {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  flex-direction: column;
+}
+#lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  margin-bottom: 10px;
+}
+.lightbox-btn {
+  background: #ff99cc;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 10px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.lightbox-btn:hover { background: #ff66aa; }
+#lightbox-counter {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="page active" id="page0">
+  <div class="center-text"> เปิดเร็ววววววว </div>
+  <button onclick="startSurprise()">กดเพื่อเปิด</button>
+</div>
+
+<div class="page" id="page1">
+  <div class="center-text">Happy 2m with Aida naaaa💕</div>
+  <button onclick="nextPage()">ถัดไป ➡️</button>
+</div>
+
+<div class="page" id="page2">
+  <div class="center-text">
+   ก็อยากบอกแกว่าขอบคุณที่อยู่ด้วยกันมีบ้างที่ไม่เข้าใจกันทะเลาะกันงอนกันแต่ก้อยากรับฟังยังปรับความเข้าใจกันมาตลอด มีแกอยู่ด้วยแล้วมีความสุขมากมันดีมากจริงๆ อยากให้เราอยู่ด้วยกันแบบนี้ไปนานๆเลย อะไรที่พี่ทำไม่ดีใส่รึโกดก็ขอโทษด้วย ติดเกม มาสาย บางครั้งก็ชอบทำอะไรใจร้อนคิดน้อยไปไม่รู้จะพูดอะไรเยอะแล้วแค่อยากบอกว่า รักแกมากๆนะ ขอบคุณสำหรับทุกอย่างที่ทำให้กันที่ทำให้แบบนี้มันอาจไม่ได้มีอะไรเยอะมากแต่ครส.ที่ให้แกไปมันคือของจริงทั้งหมดไม่เคยกั้กไม่รู้จะบอกอะไรเพิ่มอะไรที่เคยพูดไปก้ยังเหมือนเดิม วิครักนะไอด้ามากๆด้วย ทสนลเลยหล่ะ
+  </div>
+  <button onclick="nextPage()">ถัดไป ➡️</button>
+</div>
+
+<div class="page" id="page3">
+  <div class="center-text">luv u mak2</div>
+  <div class="photo-gallery">
+    <img src="pic01.jpg" alt="รูปคู่ 1">
+    <img src="pic02.jpg" alt="รูปคู่ 2">
+    <img src="pic03.jpg" alt="รูปคู่ 3">
+    <img src="pic04.jpg" alt="รูปคู่ 4">
+    <img src="pic05.jpg" alt="รูปคู่ 5">
+    <img src="pic06.jpg" alt="รูปคู่ 6">
+    <img src="pic07.jpg" alt="รูปคู่ 7">
+    <img src="pic08.jpg" alt="รูปคู่ 8">
+    <img src="pic09.jpg" alt="รูปคู่ 9">
+    <img src="pic10.jpg" alt="รูปคู่ 10">
+    <img src="pic11.jpg" alt="รูปคู่ 11">
+    <img src="pic12.jpg" alt="รูปคู่ 12">
+    <img src="pic13.jpg" alt="รูปคู่ 13">
+    <img src="pic14.jpg" alt="รูปคู่ 14">
+    <img src="pic15.jpg" alt="รูปคู่ 15">
+  </div>
+  <button onclick="nextPage()">ถัดไป ➡️</button>
+</div>
+
+<div class="page" id="page4">
+  <div class="center-text">
+    รักไอด้าที่สุดเลย <br>
+    อยากให้เราอยู่ด้วยกันแบบนี้ไปตลอดเลยนะ❤️❤️❤️
+  </div>
+  <button onclick="playMusic()">ฟังด้วยยยยยยยยยยยยยยย</button>
+</div>
+
+<div id="lightbox">
+  <div id="lightbox-counter"></div>
+  <img id="lightbox-img" src="" alt="รูปเต็ม">
+  <div>
+    <button class="lightbox-btn" id="prevBtn">◀️ ก่อนหน้า</button>
+    <button class="lightbox-btn" id="nextBtn">ถัดไป ▶️</button>
+    <button class="lightbox-btn" id="closeBtn">❌ ปิด</button>
+  </div>
+</div>
+
+<script>
+let currentPage = 0;
+
+function startSurprise(){
+  document.getElementById("page0").classList.remove("active");
+  currentPage = 1;
+  document.getElementById("page1").classList.add("active");
+  makeHearts();
+}
+
+function nextPage() {
+  document.getElementById("page" + currentPage).classList.remove("active");
+  currentPage++;
+  const next = document.getElementById("page" + currentPage);
+  if(next){ 
+    next.classList.add("active"); 
+    makeHearts();
+  }
+}
+
+function makeHearts(){
+  for(let i=0;i<8;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.bottom="0px";
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),4000);
+  }
+}
+
+// Lightbox gallery
+const galleryImgs = document.querySelectorAll(".photo-gallery img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxCounter = document.getElementById("lightbox-counter");
+let currentImgIndex = 0;
+
+function openLightbox(index){
+  currentImgIndex = index;
+  lightboxImg.src = galleryImgs[currentImgIndex].src;
+  lightboxCounter.textContent = `รูป ${currentImgIndex+1} / ${galleryImgs.length}`;
+  lightbox.style.display = "flex";
+}
+function closeLightbox(){ lightbox.style.display="none"; }
+function prevImage(){ 
+  currentImgIndex = (currentImgIndex - 1 + galleryImgs.length) % galleryImgs.length;
+  lightboxImg.src = galleryImgs[currentImgIndex].src;
+  lightboxCounter.textContent = `รูป ${currentImgIndex+1} / ${galleryImgs.length}`;
+}
+function nextImage(){ 
+  currentImgIndex = (currentImgIndex + 1) % galleryImgs.length;
+  lightboxImg.src = galleryImgs[currentImgIndex].src;
+  lightboxCounter.textContent = `รูป ${currentImgIndex+1} / ${galleryImgs.length}`;
+}
+galleryImgs.forEach((img,index)=>{ img.addEventListener("click",()=>openLightbox(index)); });
+document.getElementById("prevBtn").addEventListener("click",prevImage);
+document.getElementById("nextBtn").addEventListener("click",nextImage);
+document.getElementById("closeBtn").addEventListener("click",closeLightbox);
+
+// ฟังเพลง
+function playMusic(){
+  // ใส่ลิงก์เพลงของมึงตรงนี้
+  window.open("https://youtu.be/jbOTVZAm21M?si=R8OilDdd7Jo42sS_", "_blank");
+}
+</script>
+
+</body>
+</html>
